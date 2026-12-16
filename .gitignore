@@ -1,0 +1,5 @@
+# Dependencies (ignores in root, client, and server)
+node_modules/
+# Environment variables (ignores .env in both folders)
+.env
+.env.local
