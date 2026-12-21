@@ -1,122 +1,37 @@
 [
   {
     "id": "skit",
-    "name": "SKIT Jaipur (Main Gate)",
-    "lat": 26.822332419734998,
-    "lng": 75.8648044516433,
-    "type": "landmark",
-    "verified": true,
-    "source": "user_provided",
-    "notes": "Confirm exact gate pin on Google Maps"
+    "name": "SKIT Jaipur",
+    "lat": 26.822332,
+    "lng": 75.864804,
+    "type": "landmark"
   },
   {
     "id": "jagatpura_phatak",
     "name": "Jagatpura Railway Phatak",
-    "lat": 26.835554823459386,
-    "lng": 75.83508610174509,
-    "type": "bus_stop",
-    "verified": true,
-    "source": "worldplaces",
-    "notes": "Cross-check pin on Google Maps. On Route MB-07"
-  },
-  {
-    "id": "tonk_phatak",
-    "name": "Tonk Phatak",
-    "lat": 26.881730853457377,
-    "lng": 75.79053653309875,
-    "type": "bus_stop",
-    "verified": true,
-    "source": "mapcarta_osm",
-    "notes": "On Route MB-07"
+    "lat": 26.835555,
+    "lng": 75.835086,
+    "type": "bus_stop"
   },
   {
     "id": "rambagh_circle",
     "name": "Rambagh Circle",
-    "lat": 26.895021059242218,
-    "lng": 75.80864937631033,
-    "type": "bus_stop",
-    "verified": true,
-    "source": "mapcarta_osm",
-    "notes": "On Route MB-07"
-  },
-  {
-    "id": "sms_hospital",
-    "name": "SMS Hospital",
-    "lat": 26.9072672767513,
-    "lng": 75.81611964156701,
-    "type": "bus_stop",
-    "verified": true,
-    "source": "mapcarta_osm",
-    "notes": "Bus stop near the hospital. On Route MB-07"
+    "lat": 26.895021,
+    "lng": 75.808649,
+    "type": "bus_stop"
   },
   {
     "id": "ajmeri_gate",
     "name": "Ajmeri Gate",
-    "lat": 26.917924030033635,
-    "lng": 75.81668304376709,
-    "type": "bus_stop",
-    "verified": true,
-    "source": "mapcarta_osm",
-    "notes": "Transfer point: Routes MB-07 and MB-06A"
-  },
-  {
-    "id": "chandpole",
-    "name": "Chandpole Metro Station",
-    "lat": 26.926560719246734,
-    "lng": 75.80738948079158,
-    "type": "bus_stop",
-    "verified": true,
-    "source": "mapcarta_osm",
-    "notes": "On Route MB-07. Confirm boarding stop pin"
-  },
-  {
-    "id": "government_hostel",
-    "name": "Government Hostel (GPO)",
-    "lat": 26.91679618959165,
-    "lng": 75.8003856275987,
-    "type": "bus_stop",
-    "verified": true,
-    "source": "city_of_jaipur_listing",
-    "notes": " Transfer point: Routes MB-07 and MB-06A"
+    "lat": 26.917924,
+    "lng": 75.816683,
+    "type": "bus_stop"
   },
   {
     "id": "jaipur_junction",
     "name": "Jaipur Junction Railway Station",
-    "lat": 26.920197662069373,
-    "lng": 75.78903649253441,
-    "type": "railway_station",
-    "verified": true,
-    "source": "mapcarta_osm",
-    "notes": "Destination. Routes MB-07 and MB-06A"
-  },
-  {
-    "id": "apex_circle",
-    "name": "Apex Circle",
-    "lat": 26.854967539378695,
-    "lng": 75.82435674831353,
-    "type": "bus_stop",
-    "verified": true,
-    "source": "city_of_jaipur_listing",
-    "notes": "Start of Route MB-06A segment in this graph"
-  },
-  {
-    "id": "sanganeri_gate",
-    "name": "Sanganeri Gate",
-    "lat": 26.916071377828235,
-    "lng": 75.8249058403174,
-    "type": "bus_stop",
-    "verified": true,
-    "source": "city_of_jaipur_listing",
-    "notes": " On Route MB-06A"
-  },
-  {
-    "id": "paach_batti",
-    "name": "Paach Batti",
-    "lat": 26.916234286899467,
-    "lng": 75.80986089982653,
-    "type": "bus_stop",
-    "verified": true,
-    "source": "mapcarta_osm",
-    "notes": "On Route MB-06A"
+    "lat": 26.920198,
+    "lng": 75.789036,
+    "type": "railway_station"
   }
 ]

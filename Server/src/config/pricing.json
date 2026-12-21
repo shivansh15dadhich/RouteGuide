@@ -1,0 +1,25 @@
+{
+  "bus_fare_slabs": {
+    "status": "source_confirmed",
+
+    "rule": "One fare per ride, based on the distance ridden on one bus. Upper limit of each band is inclusive (3.0 km costs 10)",
+    "slabs": [
+      { "up_to_km": 3, "fare_inr": 10 },
+      { "up_to_km": 6, "fare_inr": 15 },
+      { "up_to_km": 12, "fare_inr": 20 },
+      { "up_to_km": 20, "fare_inr": 25 },
+      { "up_to_km": 30, "fare_inr": 30 },
+      { "up_to_km": 45, "fare_inr": 40 },
+      { "up_to_km": 70, "fare_inr": 50 }
+    ]
+  },
+  "auto": {
+    "status": "estimate",
+    "source": "Auto-union demand figure reported by Jaipur News. Not an official tariff. Replace with a real fare check",
+    "first_km_fare_inr": 30,
+    "per_km_after_inr": 14
+  },
+  "cab": null,
+  "shared_auto": "Fare is stored per seat on each edge in edges.json",
+  "walk_speed_kmh": 5
+}
