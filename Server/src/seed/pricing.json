@@ -21,5 +21,6 @@
   },
   "cab": null,
   "shared_auto": "Fare is stored per seat on each edge in edges.json",
-  "walk_speed_kmh": 5
+  "walk_speed_kmh": 5,
+  "frequency_min": 22
 }

@@ -23,6 +23,6 @@ const Edgeschema = new mongoose.Schema({
   cost_inr: { type: Number, min: 0 },
   status: { type: String, required: true, enum: ["checked", "estimate"] },
 });
-Edgeschema.index({ from: 1, to: 1, mode: 1 }, { unique: true });
+Edgeschema.index({ from: 1, to: 1, mode: 1, route_id: 1 }, { unique: true });
 const Edge = mongoose.model("Edge", Edgeschema);
 module.exports = Edge;
