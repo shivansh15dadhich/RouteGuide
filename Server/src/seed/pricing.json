@@ -15,7 +15,7 @@
   },
   "auto": {
     "status": "estimate",
-    "source": "Auto-union demand figure reported by Jaipur News. Not an official tariff. Replace with a real fare check",
+    "source": "Auto-union demand figure reported by Jaipur News. Not an official tariff.",
     "first_km_fare_inr": 30,
     "per_km_after_inr": 14
   },
