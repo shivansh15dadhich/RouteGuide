@@ -1,0 +1,14 @@
+from,to,used_by,distance_km
+sanganer,durgapura,AC-01 and AC-02,6.6
+
+durgapura,tonk_phatak,AC-01 and AC-02,4.5,
+tonk_phatak,rambagh_circle,AC-01 and AC-02, 3 
+ajmeri_gate,sanganeri_gate,AC-01,1
+sanganeri_gate,badi_chopar,AC-01,1.5,
+badi_chopar,jal_mahal,AC-01,4,
+jal_mahal,amber_fort,AC-01,5.5,
+jaipur_junction,chandpole,AC-02,2.9
+chandpole,badi_chopar,AC-02,2.2
+badi_chopar,ajmeri_gate,AC-0,2.3
+sanganer,pratap_nagar,AC-02,2.3
+pratap_nagar,sitapura,AC-02,5

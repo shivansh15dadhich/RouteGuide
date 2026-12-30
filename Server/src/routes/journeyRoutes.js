@@ -7,6 +7,8 @@ const getSummary = require("../engine/getSummary");
 const pickBest = require("../engine/pickBest");
 const router = express.Router();
 
+const MAX_CHANGES = 2;
+
 // GET /api/journeys?from=skit&to=jaipur_junction
 router.get("/", async (req, res) => {
   try {
@@ -29,7 +31,9 @@ router.get("/", async (req, res) => {
     }
 
     const routes = findRoutes(graph, from, to);
-    const journeys = routes.map((route) => getSummary(groupLegs(route)));
+    const journeys = routes
+      .map((route) => getSummary(groupLegs(route)))
+      .filter((journey) => journey.transfers <= MAX_CHANGES); // nobody wants 5 buses
     const best = pickBest(journeys);
 
     res.status(200).json({ from, to, journeys, best });

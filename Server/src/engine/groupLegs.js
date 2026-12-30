@@ -4,7 +4,7 @@ function groupLegs(route) {
   for (const edge of route) {
     const last = legs[legs.length - 1]; // the leg before this one
 
-    // 1. if last exists, AND both are "bus", AND the route_id is the same:
+    // same bus as the last leg? then it is one longer ride
     if (
       last &&
       last.mode === "bus" &&
@@ -14,13 +14,11 @@ function groupLegs(route) {
       last.to = edge.to;
       last.distance_km += edge.distance_km;
       last.duration_min += edge.duration_min;
+      last.stops.push(edge.to);
     } else {
-      legs.push({ ...edge });
+      // stops = every place on this leg, in order. The map draws its line through them
+      legs.push({ ...edge, stops: [edge.from, edge.to] });
     }
-    //      - last.to becomes edge.to
-    //      - add edge.distance_km to last.distance_km
-    //      - add edge.duration_min to last.duration_min
-    // 2. otherwise: push a copy of the edge, { ...edge }
   }
 
   return legs;

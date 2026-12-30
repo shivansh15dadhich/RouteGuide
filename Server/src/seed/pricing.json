@@ -22,5 +22,5 @@
   "cab": null,
   "shared_auto": "Fare is stored per seat on each edge in edges.json",
   "walk_speed_kmh": 5,
-  "frequency_min": 22
+  "frequency_min": { "AC-01": 24, "AC-02": 15, "AC-07": 22 }
 }

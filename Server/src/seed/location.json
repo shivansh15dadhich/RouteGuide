@@ -33,5 +33,75 @@
     "lat": 26.920198,
     "lng": 75.789036,
     "type": "railway_station"
+  },
+  {
+    "id": "sanganer",
+    "name": "Sanganer Police Station",
+    "lat": 26.819204,
+    "lng": 75.796427,
+    "type": "bus_stop"
+  },
+  {
+    "id": "durgapura",
+    "name": "Durgapura",
+    "lat": 26.851652,
+    "lng": 75.786258,
+    "type": "bus_stop"
+  },
+  {
+    "id": "tonk_phatak",
+    "name": "Tonk Phatak",
+    "lat": 26.879323,
+    "lng": 75.790883,
+    "type": "bus_stop"
+  },
+  {
+    "id": "sanganeri_gate",
+    "name": "Sanganeri Gate",
+    "lat": 26.916017,
+    "lng": 75.824826,
+    "type": "bus_stop"
+  },
+  {
+    "id": "badi_chopar",
+    "name": "Badi Chopar",
+    "lat": 26.924104,
+    "lng": 75.83158,
+    "type": "bus_stop"
+  },
+  {
+    "id": "jal_mahal",
+    "name": "Jal Mahal",
+    "lat": 26.9553,
+    "lng": 75.84253,
+    "type": "landmark"
+  },
+  {
+    "id": "amber_fort",
+    "name": "Amber Fort",
+    "lat": 26.985584,
+    "lng": 75.853924,
+    "type": "landmark"
+  },
+  {
+    "id": "chandpole",
+    "name": "Chandpole",
+    "lat": 26.924897,
+    "lng": 75.813442,
+    "type": "bus_stop"
+  },
+  {
+    "id": "pratap_nagar",
+    "name": "Pratap Nagar",
+    "lat": 26.804143,
+    "lng": 75.807951,
+    "type": "bus_stop"
+  },
+  {
+    "id": "sitapura",
+    "name": "Sitapura",
+    "lat": 26.781476,
+    "lng": 75.82926,
+    "type": "bus_stop"
   }
 ]

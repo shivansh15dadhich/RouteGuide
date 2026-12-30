@@ -1,0 +1,19 @@
+@import "tailwindcss";
+
+/* My own names for the design's font and colours.
+   --color-ink gives classes like text-ink, bg-ink and border-ink. */
+@theme {
+  --font-sans: Hind, system-ui, sans-serif;
+  --color-ink: #14213d;
+  --color-muted: #45526b;
+  --color-line: #cdd5e1;
+  --color-field: #8a96aa;
+  --color-brand: #1d4ed8;
+  --color-picked: #eef3ff;
+  --color-ground: #e6ebf2;
+}
+
+/* Leaflet sets its own font, so the map labels need ours. */
+.leaflet-container {
+  font-family: var(--font-sans);
+}

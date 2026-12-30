@@ -58,5 +58,1205 @@
     "duration_min": 14,
     "cost_inr": null,
     "status": "estimate"
+  },
+  {
+    "from": "sanganer",
+    "to": "tonk_phatak",
+    "mode": "bus",
+    "route_id": "AC-01",
+    "distance_km": 11.1,
+    "duration_min": 44,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "tonk_phatak",
+    "to": "rambagh_circle",
+    "mode": "bus",
+    "route_id": "AC-01",
+    "distance_km": 3,
+    "duration_min": 12,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "rambagh_circle",
+    "to": "ajmeri_gate",
+    "mode": "bus",
+    "route_id": "AC-01",
+    "distance_km": 3.5,
+    "duration_min": 14,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "ajmeri_gate",
+    "to": "sanganeri_gate",
+    "mode": "bus",
+    "route_id": "AC-01",
+    "distance_km": 1,
+    "duration_min": 4,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "sanganeri_gate",
+    "to": "badi_chopar",
+    "mode": "bus",
+    "route_id": "AC-01",
+    "distance_km": 1.5,
+    "duration_min": 6,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "badi_chopar",
+    "to": "jal_mahal",
+    "mode": "bus",
+    "route_id": "AC-01",
+    "distance_km": 4,
+    "duration_min": 16,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jal_mahal",
+    "to": "amber_fort",
+    "mode": "bus",
+    "route_id": "AC-01",
+    "distance_km": 5.5,
+    "duration_min": 22,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jaipur_junction",
+    "to": "chandpole",
+    "mode": "bus",
+    "route_id": "AC-02",
+    "distance_km": 2.9,
+    "duration_min": 12,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "chandpole",
+    "to": "badi_chopar",
+    "mode": "bus",
+    "route_id": "AC-02",
+    "distance_km": 2.2,
+    "duration_min": 9,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "badi_chopar",
+    "to": "ajmeri_gate",
+    "mode": "bus",
+    "route_id": "AC-02",
+    "distance_km": 2.3,
+    "duration_min": 9,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "ajmeri_gate",
+    "to": "rambagh_circle",
+    "mode": "bus",
+    "route_id": "AC-02",
+    "distance_km": 3.5,
+    "duration_min": 14,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "rambagh_circle",
+    "to": "tonk_phatak",
+    "mode": "bus",
+    "route_id": "AC-02",
+    "distance_km": 3,
+    "duration_min": 12,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "tonk_phatak",
+    "to": "durgapura",
+    "mode": "bus",
+    "route_id": "AC-02",
+    "distance_km": 4.5,
+    "duration_min": 18,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "durgapura",
+    "to": "sanganer",
+    "mode": "bus",
+    "route_id": "AC-02",
+    "distance_km": 6.6,
+    "duration_min": 26,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "sanganer",
+    "to": "pratap_nagar",
+    "mode": "bus",
+    "route_id": "AC-02",
+    "distance_km": 2.3,
+    "duration_min": 9,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "pratap_nagar",
+    "to": "sitapura",
+    "mode": "bus",
+    "route_id": "AC-02",
+    "distance_km": 5,
+    "duration_min": 20,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "skit",
+    "to": "jagatpura_phatak",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 3.7,
+    "duration_min": 9,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "skit",
+    "to": "rambagh_circle",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 11.6,
+    "duration_min": 28,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "skit",
+    "to": "ajmeri_gate",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 14.3,
+    "duration_min": 34,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "skit",
+    "to": "sanganer",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 9.4,
+    "duration_min": 22,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "skit",
+    "to": "durgapura",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 11.5,
+    "duration_min": 27,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "skit",
+    "to": "tonk_phatak",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 12.4,
+    "duration_min": 30,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "skit",
+    "to": "sanganeri_gate",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 14,
+    "duration_min": 33,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "skit",
+    "to": "badi_chopar",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 16,
+    "duration_min": 38,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "skit",
+    "to": "jal_mahal",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 19.7,
+    "duration_min": 47,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "skit",
+    "to": "amber_fort",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 23.1,
+    "duration_min": 55,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "skit",
+    "to": "chandpole",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 15.4,
+    "duration_min": 37,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "skit",
+    "to": "pratap_nagar",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 7.2,
+    "duration_min": 17,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "skit",
+    "to": "sitapura",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 8.7,
+    "duration_min": 21,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jagatpura_phatak",
+    "to": "rambagh_circle",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 8.1,
+    "duration_min": 19,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jagatpura_phatak",
+    "to": "ajmeri_gate",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 10.8,
+    "duration_min": 26,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jagatpura_phatak",
+    "to": "jaipur_junction",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 13.6,
+    "duration_min": 32,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jagatpura_phatak",
+    "to": "sanganer",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 7.9,
+    "duration_min": 19,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jagatpura_phatak",
+    "to": "durgapura",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 7.6,
+    "duration_min": 18,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jagatpura_phatak",
+    "to": "tonk_phatak",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 8.8,
+    "duration_min": 21,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jagatpura_phatak",
+    "to": "sanganeri_gate",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 10.5,
+    "duration_min": 25,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jagatpura_phatak",
+    "to": "badi_chopar",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 12.4,
+    "duration_min": 30,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jagatpura_phatak",
+    "to": "jal_mahal",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 16.2,
+    "duration_min": 39,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jagatpura_phatak",
+    "to": "amber_fort",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 19.6,
+    "duration_min": 47,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jagatpura_phatak",
+    "to": "chandpole",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 11.9,
+    "duration_min": 28,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jagatpura_phatak",
+    "to": "pratap_nagar",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 8.6,
+    "duration_min": 21,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jagatpura_phatak",
+    "to": "sitapura",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 9.2,
+    "duration_min": 22,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "rambagh_circle",
+    "to": "ajmeri_gate",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 3,
+    "duration_min": 7,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "rambagh_circle",
+    "to": "jaipur_junction",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 5.8,
+    "duration_min": 14,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "rambagh_circle",
+    "to": "sanganer",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 9.1,
+    "duration_min": 22,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "rambagh_circle",
+    "to": "durgapura",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 7.2,
+    "duration_min": 17,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "rambagh_circle",
+    "to": "tonk_phatak",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 3.5,
+    "duration_min": 8,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "rambagh_circle",
+    "to": "sanganeri_gate",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 3.6,
+    "duration_min": 9,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "rambagh_circle",
+    "to": "badi_chopar",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 4.9,
+    "duration_min": 12,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "rambagh_circle",
+    "to": "jal_mahal",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 8.9,
+    "duration_min": 21,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "rambagh_circle",
+    "to": "amber_fort",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 12.3,
+    "duration_min": 29,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "rambagh_circle",
+    "to": "chandpole",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 4.2,
+    "duration_min": 10,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "rambagh_circle",
+    "to": "pratap_nagar",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 11.1,
+    "duration_min": 26,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "rambagh_circle",
+    "to": "sitapura",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 14.8,
+    "duration_min": 35,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "ajmeri_gate",
+    "to": "jaipur_junction",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 3.8,
+    "duration_min": 9,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "ajmeri_gate",
+    "to": "sanganer",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 11.8,
+    "duration_min": 28,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "ajmeri_gate",
+    "to": "durgapura",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 9.9,
+    "duration_min": 24,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "ajmeri_gate",
+    "to": "tonk_phatak",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 6.2,
+    "duration_min": 15,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "ajmeri_gate",
+    "to": "sanganeri_gate",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 1.4,
+    "duration_min": 3,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "ajmeri_gate",
+    "to": "badi_chopar",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 2.4,
+    "duration_min": 6,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "ajmeri_gate",
+    "to": "jal_mahal",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 6.4,
+    "duration_min": 15,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "ajmeri_gate",
+    "to": "amber_fort",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 9.8,
+    "duration_min": 23,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "ajmeri_gate",
+    "to": "chandpole",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 1.4,
+    "duration_min": 3,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "ajmeri_gate",
+    "to": "pratap_nagar",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 13.9,
+    "duration_min": 33,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "ajmeri_gate",
+    "to": "sitapura",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 17.6,
+    "duration_min": 42,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jaipur_junction",
+    "to": "sanganer",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 13.6,
+    "duration_min": 32,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jaipur_junction",
+    "to": "durgapura",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 10.5,
+    "duration_min": 25,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jaipur_junction",
+    "to": "tonk_phatak",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 5.3,
+    "duration_min": 13,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jaipur_junction",
+    "to": "sanganeri_gate",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 4.6,
+    "duration_min": 11,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jaipur_junction",
+    "to": "badi_chopar",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 4.7,
+    "duration_min": 11,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jaipur_junction",
+    "to": "jal_mahal",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 8.6,
+    "duration_min": 21,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jaipur_junction",
+    "to": "amber_fort",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 12.1,
+    "duration_min": 29,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jaipur_junction",
+    "to": "chandpole",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 2.8,
+    "duration_min": 7,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jaipur_junction",
+    "to": "pratap_nagar",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 15.6,
+    "duration_min": 37,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jaipur_junction",
+    "to": "sitapura",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 19.3,
+    "duration_min": 46,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "sanganer",
+    "to": "durgapura",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 6.3,
+    "duration_min": 15,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "sanganer",
+    "to": "tonk_phatak",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 7.4,
+    "duration_min": 18,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "sanganer",
+    "to": "sanganeri_gate",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 12.3,
+    "duration_min": 29,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "sanganer",
+    "to": "badi_chopar",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 13.7,
+    "duration_min": 33,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "sanganer",
+    "to": "jal_mahal",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 17.7,
+    "duration_min": 42,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "sanganer",
+    "to": "amber_fort",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 21.1,
+    "duration_min": 50,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "sanganer",
+    "to": "chandpole",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 12.9,
+    "duration_min": 31,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "sanganer",
+    "to": "pratap_nagar",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 2.7,
+    "duration_min": 6,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "sanganer",
+    "to": "sitapura",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 6.4,
+    "duration_min": 15,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "durgapura",
+    "to": "tonk_phatak",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 3.4,
+    "duration_min": 8,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "durgapura",
+    "to": "sanganeri_gate",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 10.4,
+    "duration_min": 25,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "durgapura",
+    "to": "badi_chopar",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 11.8,
+    "duration_min": 28,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "durgapura",
+    "to": "jal_mahal",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 15.7,
+    "duration_min": 37,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "durgapura",
+    "to": "amber_fort",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 19.2,
+    "duration_min": 46,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "durgapura",
+    "to": "chandpole",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 12.1,
+    "duration_min": 29,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "durgapura",
+    "to": "pratap_nagar",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 8.4,
+    "duration_min": 20,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "durgapura",
+    "to": "sitapura",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 12.1,
+    "duration_min": 29,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "tonk_phatak",
+    "to": "sanganeri_gate",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 6.7,
+    "duration_min": 16,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "tonk_phatak",
+    "to": "badi_chopar",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 8.1,
+    "duration_min": 19,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "tonk_phatak",
+    "to": "jal_mahal",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 12,
+    "duration_min": 29,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "tonk_phatak",
+    "to": "amber_fort",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 15.4,
+    "duration_min": 37,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "tonk_phatak",
+    "to": "chandpole",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 7.3,
+    "duration_min": 17,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "tonk_phatak",
+    "to": "pratap_nagar",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 9.4,
+    "duration_min": 22,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "tonk_phatak",
+    "to": "sitapura",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 13.1,
+    "duration_min": 31,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "sanganeri_gate",
+    "to": "badi_chopar",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 1.6,
+    "duration_min": 4,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "sanganeri_gate",
+    "to": "jal_mahal",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 5.5,
+    "duration_min": 13,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "sanganeri_gate",
+    "to": "amber_fort",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 8.9,
+    "duration_min": 21,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "sanganeri_gate",
+    "to": "chandpole",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 2.3,
+    "duration_min": 5,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "sanganeri_gate",
+    "to": "pratap_nagar",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 14.4,
+    "duration_min": 34,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "sanganeri_gate",
+    "to": "sitapura",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 18.1,
+    "duration_min": 43,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "badi_chopar",
+    "to": "jal_mahal",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 4.8,
+    "duration_min": 11,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "badi_chopar",
+    "to": "amber_fort",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 8.2,
+    "duration_min": 20,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "badi_chopar",
+    "to": "chandpole",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 2.1,
+    "duration_min": 5,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "badi_chopar",
+    "to": "pratap_nagar",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 15.7,
+    "duration_min": 37,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "badi_chopar",
+    "to": "sitapura",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 19.4,
+    "duration_min": 46,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jal_mahal",
+    "to": "amber_fort",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 4,
+    "duration_min": 10,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jal_mahal",
+    "to": "chandpole",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 6,
+    "duration_min": 14,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jal_mahal",
+    "to": "pratap_nagar",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 19.7,
+    "duration_min": 47,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "jal_mahal",
+    "to": "sitapura",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 23.4,
+    "duration_min": 56,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "amber_fort",
+    "to": "chandpole",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 9.4,
+    "duration_min": 22,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "amber_fort",
+    "to": "pratap_nagar",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 23.1,
+    "duration_min": 55,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "amber_fort",
+    "to": "sitapura",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 26.8,
+    "duration_min": 64,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "chandpole",
+    "to": "pratap_nagar",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 15,
+    "duration_min": 36,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "chandpole",
+    "to": "sitapura",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 18.7,
+    "duration_min": 45,
+    "cost_inr": null,
+    "status": "estimate"
+  },
+  {
+    "from": "pratap_nagar",
+    "to": "sitapura",
+    "mode": "auto",
+    "route_id": null,
+    "distance_km": 4.7,
+    "duration_min": 11,
+    "cost_inr": null,
+    "status": "estimate"
   }
 ]
