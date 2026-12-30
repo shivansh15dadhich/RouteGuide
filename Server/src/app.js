@@ -3,7 +3,8 @@ const journeyRoutes = require("./routes/journeyRoutes");
 const express = require("express");
 const app = express();
 const cors = require("cors");
-app.use(cors({ origin: "http://localhost:5173" }));
+// only this website may read my API from a browser
+app.use(cors({ origin: process.env.CLIENT_URL || "http://localhost:5173" }));
 app.use(express.json());
 app.use("/api/locations", locationRoutes);
 app.use("/api/journeys", journeyRoutes);
