@@ -3,3 +3,7 @@ node_modules/
 # Environment variables (ignores .env in both folders)
 .env
 .env.local
+
+# My own notes stay on my computer. Only the main README goes to GitHub
+*.md
+!/README.md
