@@ -1,5 +1,9 @@
 # RouteGuide
 
+**Live app:** https://route-guide-eight.vercel.app
+
+The backend runs on a free server that sleeps when nobody uses it. The first visit can take about a minute to load the places.
+
 RouteGuide compares ways to travel around Jaipur by cost, time and number of changes. Pick two places and it shows the **cheapest**, **fastest** and most **balanced** way to go, with the steps and a map.
 
 For example, from SKIT to Jaipur Junction:
